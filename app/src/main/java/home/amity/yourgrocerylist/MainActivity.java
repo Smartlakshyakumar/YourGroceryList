@@ -12,6 +12,9 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
 
         //go to the xml everyone
+        // abhay, vasu, kanhav and hardik go to xml
+        //do the changes and then right you name here
+        //then go VCS, click Git go to push and then click push which is in the bottom right
 
     }
 }
