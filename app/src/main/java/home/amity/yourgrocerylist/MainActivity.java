@@ -100,7 +100,7 @@ public class MainActivity extends AppCompatActivity {
             try {
                 // Google Sign In was successful, authenticate with Firebase
                 GoogleSignInAccount account = task.getResult(ApiException.class);
-                Toast.makeText(this, "Successful", Toast.LENGTH_SHORT).show();
+
                 FirebaseGoogleAuth(account.getIdToken());
 
             } catch (ApiException e) {
@@ -120,7 +120,7 @@ public class MainActivity extends AppCompatActivity {
                     public void onComplete(@NonNull Task<AuthResult> task) {
                         if (task.isSuccessful()) {
                             // Sign in success, update UI with the signed-in user's information
-                            Toast.makeText(MainActivity.this, "Success 2 ", Toast.LENGTH_SHORT).show();
+
 
                             FirebaseUser user = mAuth.getCurrentUser();
                             updateUI(user);
@@ -141,7 +141,8 @@ public class MainActivity extends AppCompatActivity {
             String personEmail = account.getEmail();
             Uri personPhoto = account.getPhotoUrl();
 
-            Toast.makeText(MainActivity.this, personName + personEmail, Toast.LENGTH_SHORT).show();
+            Intent intent = new Intent(MainActivity.this,SignInActivity.class);
+            startActivity(intent);
         }
     }
 }
