@@ -1,0 +1,114 @@
+{
+  "project_info": {
+    "project_number": "481411586870",
+    "firebase_url": "https://grocery-app-e3e12-default-rtdb.firebaseio.com",
+    "project_id": "grocery-app-e3e12",
+    "storage_bucket": "grocery-app-e3e12.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481411586870:android:d06d1a4adcfdaa1cf1b197",
+        "android_client_info": {
+          "package_name": "com.abhay.grocery_lol"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "481411586870-27osmrd7in87rfpstpa5f8c5ali2v9os.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.abhay.grocery_lol",
+            "certificate_hash": "268bd45d51bdbf774cf6e2a18548de1bc293026f"
+          }
+        },
+        {
+          "client_id": "481411586870-4sst7kbafj96a6cv52bemkf2cf7t9k49.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwir-EBUFOEkn35DI_m6_e6nOiKw4sksg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "481411586870-4sst7kbafj96a6cv52bemkf2cf7t9k49.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481411586870:android:8f0d378a1c972d67f1b197",
+        "android_client_info": {
+          "package_name": "com.abhay.grocery_retriever"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "481411586870-4sst7kbafj96a6cv52bemkf2cf7t9k49.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwir-EBUFOEkn35DI_m6_e6nOiKw4sksg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "481411586870-4sst7kbafj96a6cv52bemkf2cf7t9k49.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481411586870:android:f746fec459dadf47f1b197",
+        "android_client_info": {
+          "package_name": "home.amity.yourgrocerylist"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "481411586870-87u4rq3gscfauure31o1k2qvloibe1ei.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "home.amity.yourgrocerylist",
+            "certificate_hash": "268bd45d51bdbf774cf6e2a18548de1bc293026f"
+          }
+        },
+        {
+          "client_id": "481411586870-4sst7kbafj96a6cv52bemkf2cf7t9k49.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwir-EBUFOEkn35DI_m6_e6nOiKw4sksg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "481411586870-4sst7kbafj96a6cv52bemkf2cf7t9k49.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
