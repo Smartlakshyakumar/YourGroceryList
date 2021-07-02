@@ -81,6 +81,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "481411586870-13os6u18ig0kv92a018mcfreunu67u2b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "home.amity.yourgrocerylist",
+            "certificate_hash": "203a3d69427dc7918e2322b4c1f4e5464a15e4f5"
+          }
+        },
+        {
           "client_id": "481411586870-87u4rq3gscfauure31o1k2qvloibe1ei.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
