@@ -20,7 +20,7 @@
         app:layout_constraintVertical_bias="0.053" />
 
     <Button
-        android:id="@+id/button7"
+        android:id="@+id/MoveToMonthly"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Monthly"
@@ -45,7 +45,7 @@
         app:layout_constraintVertical_bias="0.096" />
 
     <Button
-        android:id="@+id/button5"
+        android:id="@+id/MoveToDaily"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Daily"
@@ -58,7 +58,7 @@
         app:layout_constraintVertical_bias="0.224" />
 
     <Button
-        android:id="@+id/button8"
+        android:id="@+id/MoveToOrderSuggestions"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Order Suggestions"
@@ -70,7 +70,7 @@
         app:layout_constraintVertical_bias="0.74" />
 
     <Button
-        android:id="@+id/button6"
+        android:id="@+id/MoveToWeekly"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Weekly"
