@@ -20,52 +20,43 @@ import com.google.firebase.database.DatabaseReference;
 import com.google.firebase.database.FirebaseDatabase;
 import com.google.firebase.database.ValueEventListener;
 
-public class SignInActivity extends AppCompatActivity {
-    Button button;
-    FirebaseDatabase rootNode;
-    DatabaseReference reference;
-    DatabaseReference reff;
-    TextView name1 , email1;
+        public class SignInActivity extends AppCompatActivity {
 
- // Abhay please remove thre firebase code from activity
-
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_sign_in);
-        button = findViewById(R.id.btn_submit);
-        name1 = findViewById(R.id.name_lol);
-        email1 = findViewById(R.id.email_lol);
+            FirebaseDatabase rootNode;
+            DatabaseReference reference;
+            DatabaseReference reff;
 
 
 
 
-
-        GoogleSignInAccount signInAccount = GoogleSignIn.getLastSignedInAccount(this);
-
-
-        String name = signInAccount.getDisplayName().toString();
-        String email = signInAccount.getEmail().toString();
-        String uid = signInAccount.getId();
-
-
-        button.setOnClickListener(new View.OnClickListener() {
             @Override
-            public void onClick(View view) {
+            protected void onCreate(Bundle savedInstanceState) {
+                super.onCreate(savedInstanceState);
+                setContentView(R.layout.activity_sign_in);
+
+                GoogleSignInAccount signInAccount = GoogleSignIn.getLastSignedInAccount(this);
+
+
+                String name = signInAccount.getDisplayName().toString();
+                String email = signInAccount.getEmail().toString();
+                String uid = signInAccount.getId();
+
+
+
                 rootNode = FirebaseDatabase.getInstance();
                 reference = rootNode.getReference("users");
                 UserHelperClass userHelperClass = new UserHelperClass(name,email);
 
                 reference.child(uid).setValue(userHelperClass);
                 reff = FirebaseDatabase.getInstance().getReference("users").child(uid);
+
                 reff.addValueEventListener(new ValueEventListener() {
                     @Override
                     public void onDataChange(@NonNull DataSnapshot snapshot) {
 
                         String name2 = snapshot.child("name").getValue().toString();
                         String email2 = snapshot.child("email").getValue().toString();
-                        email1.setText(email2);
-                        name1.setText(name2);
+
 
                     }
 
@@ -75,14 +66,22 @@ public class SignInActivity extends AppCompatActivity {
                     }
                 });
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
             }
-        });
-
-
-
-
-
-
-
-    }
 }
