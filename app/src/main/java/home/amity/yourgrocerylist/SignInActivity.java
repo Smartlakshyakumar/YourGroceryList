@@ -27,8 +27,7 @@ public class SignInActivity extends AppCompatActivity {
     DatabaseReference reff;
     TextView name1 , email1;
 
-
-
+ // Abhay please remove thre firebase code from activity
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
