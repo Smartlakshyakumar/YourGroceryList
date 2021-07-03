@@ -30,7 +30,7 @@ public class SignInActivity extends AppCompatActivity {
     FirebaseDatabase rootNode;
     DatabaseReference reference;
     DatabaseReference reff;
-
+    Button Move_Daily, Move_Weekly, Move_Monthly, Move_OrderSuggestions;
 
 
     @Override
@@ -39,14 +39,21 @@ public class SignInActivity extends AppCompatActivity {
         setContentView(R.layout.activity_sign_in);
 
         GoogleSignInAccount signInAccount = GoogleSignIn.getLastSignedInAccount(this);
-
-
         String name = signInAccount.getDisplayName().toString();
         String email = signInAccount.getEmail().toString();
         String uid = signInAccount.getId();
 
-
-
+            Move_Daily.findViewById(R.id.MoveToDaily);
+            Move_Weekly.findViewById(R.id.MoveToWeekly);
+            Move_Monthly.findViewById(R.id.MoveToMonthly);
+            Move_OrderSuggestions.findViewById(R.id.MoveToOrderSuggestions);
+            Move_Daily.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    Intent intent = new Intent(v.getContext(), InputDailyItems.class);
+                    startActivity(intent);
+                }
+            });
 
         rootNode = FirebaseDatabase.getInstance();
         reference = rootNode.getReference("users");
