@@ -26,8 +26,7 @@ import com.google.firebase.database.DatabaseReference;
 import com.google.firebase.database.FirebaseDatabase;
 import com.google.firebase.database.ValueEventListener;
 
-public class SignInActivity extends AppCompatActivity {
-    FirebaseDatabase rootNode;
+public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode;
     DatabaseReference reference;
     DatabaseReference reff;
     Button Move_Daily, Move_Weekly, Move_Monthly, Move_OrderSuggestions;
@@ -50,8 +49,8 @@ public class SignInActivity extends AppCompatActivity {
             Move_Daily.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
-                    Intent intent = new Intent(v.getContext(), InputDailyItems.class);
-                    startActivity(intent);
+                    Intent intent1 = new Intent(v.getContext(), InputDailyItems.class);
+                    startActivity(intent1);
                 }
             });
 
