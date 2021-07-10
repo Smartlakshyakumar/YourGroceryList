@@ -61,7 +61,7 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
         Move_Weekly.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Intent intent2 = new Intent(v.getContext(), InputDailyItems.class);
+                Intent intent2 = new Intent(v.getContext(), InputWeeklyItems.class);
                 startActivity(intent2);
             }
         });
@@ -69,7 +69,7 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
         Move_Monthly.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Intent intent3 = new Intent(v.getContext(), InputDailyItems.class);
+                Intent intent3 = new Intent(v.getContext(), InputMonthlyItems.class);
                 startActivity(intent3);
             }
         });
@@ -77,7 +77,7 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
         Move_OrderSuggestions.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Intent intent4 = new Intent(v.getContext(), InputDailyItems.class);
+                Intent intent4 = new Intent(v.getContext(), GetOrderSuggestions.class);
                 startActivity(intent4);
             }
         });
