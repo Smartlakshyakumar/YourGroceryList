@@ -42,17 +42,42 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
         String email = signInAccount.getEmail().toString();
         String uid = signInAccount.getId();
 
-            Move_Daily.findViewById(R.id.MoveToDaily);
-            Move_Weekly.findViewById(R.id.MoveToWeekly);
-            Move_Monthly.findViewById(R.id.MoveToMonthly);
-            Move_OrderSuggestions.findViewById(R.id.MoveToOrderSuggestions);
-            Move_Daily.setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View v) {
-                    Intent intent1 = new Intent(v.getContext(), InputDailyItems.class);
-                    startActivity(intent1);
-                }
-            });
+        Move_Daily = findViewById(R.id.MoveToDaily);
+        Move_Weekly = findViewById(R.id.MoveToWeekly);
+        Move_Monthly = findViewById(R.id.MoveToMonthly);
+        Move_OrderSuggestions = findViewById(R.id.MoveToOrderSuggestions);
+
+        Move_Daily.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent1 = new Intent(v.getContext(), InputDailyItems.class);
+                startActivity(intent1);
+            }
+        });
+
+        Move_Weekly.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent2 = new Intent(v.getContext(), InputDailyItems.class);
+                startActivity(intent2);
+            }
+        });
+
+        Move_Monthly.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent3 = new Intent(v.getContext(), InputDailyItems.class);
+                startActivity(intent3);
+            }
+        });
+
+        Move_OrderSuggestions.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent4 = new Intent(v.getContext(), InputDailyItems.class);
+                startActivity(intent4);
+            }
+        });
 
         rootNode = FirebaseDatabase.getInstance();
         reference = rootNode.getReference("users");
@@ -77,24 +102,6 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
 
             }
         });
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
     }
 
 
