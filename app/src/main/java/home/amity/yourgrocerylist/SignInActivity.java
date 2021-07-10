@@ -18,6 +18,7 @@ import com.google.android.gms.common.SignInButton;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.OnSuccessListener;
 import com.google.android.gms.tasks.Task;
+import com.google.android.material.snackbar.Snackbar;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.database.DataSnapshot;
@@ -29,6 +30,7 @@ import com.google.firebase.database.ValueEventListener;
 public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode;
     DatabaseReference reference;
     DatabaseReference reff;
+    TextView text_lol;
     Button Move_Daily, Move_Weekly, Move_Monthly, Move_OrderSuggestions;
 
 
@@ -41,6 +43,7 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
         String name = signInAccount.getDisplayName().toString();
         String email = signInAccount.getEmail().toString();
         String uid = signInAccount.getId();
+        text_lol = findViewById(R.id.Input_item);
 
         Move_Daily = findViewById(R.id.MoveToDaily);
         Move_Weekly = findViewById(R.id.MoveToWeekly);
@@ -86,12 +89,18 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
         reference.child(uid).setValue(userHelperClass);
         reff = FirebaseDatabase.getInstance().getReference("users").child(uid);
 
+
         reff.addValueEventListener(new ValueEventListener() {
             @Override
             public void onDataChange(@NonNull DataSnapshot snapshot) {
 
                 String name2 = snapshot.child("name").getValue().toString();
                 String email2 = snapshot.child("email").getValue().toString();
+                String text = snapshot.child("hello").getValue().toString();
+                text_lol.setText(text);
+
+
+
 
 
 

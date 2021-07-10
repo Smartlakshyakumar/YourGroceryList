@@ -14,7 +14,7 @@
         android:gravity="center"
         android:scrollbarSize="25dp"
         android:text="INPUT DAILY ITEMS"
-        android:textSize="45sp" />
+        android:textSize="30sp" />
 
     <Button
         android:id="@+id/button"
