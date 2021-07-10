@@ -3,14 +3,14 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="wrap_content"
-    android:layout_height="match_parent"
+    android:layout_height="wrap_content"
     android:orientation="vertical"
     tools:context=".InputDailyItems">
 
     <TextView
         android:id="@+id/textView3"
-        android:layout_width="520dp"
-        android:layout_height="94dp"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
         android:gravity="center"
         android:scrollbarSize="25dp"
         android:text="INPUT DAILY ITEMS"
@@ -18,22 +18,22 @@
 
     <EditText
         android:id="@+id/editTextTextPersonName2"
-        android:layout_width="188dp"
-        android:layout_height="62dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         android:ems="10"
         android:inputType="textPersonName"
         android:text="EDIT TEXT" />
 
-    <ListView
-        android:layout_width="415dp"
-        android:layout_height="wrap_content" >
+    <Button
+        android:id="@+id/button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Button" />
 
-        <Button
-            android:id="@+id/button"
-            android:layout_width="185dp"
-            android:layout_height="88dp"
-            android:text="Button"
-            android:textSize="25sp" />
-    </ListView>
+    <ListView
+        android:id="@+id/ListView"
+        android:layout_width="410dp"
+        android:layout_height="517dp"
+        android:layout_gravity="bottom" />
 
 </LinearLayout>
