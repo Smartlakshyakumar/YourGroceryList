@@ -4,6 +4,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
+import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -31,6 +32,7 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
     DatabaseReference reference;
     DatabaseReference reff;
     TextView text_lol;
+
     Button Move_Daily, Move_Weekly, Move_Monthly, Move_OrderSuggestions;
 
 
@@ -44,6 +46,7 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
         String email = signInAccount.getEmail().toString();
         String uid = signInAccount.getId();
         text_lol = findViewById(R.id.Input_item);
+
 
         Move_Daily = findViewById(R.id.MoveToDaily);
         Move_Weekly = findViewById(R.id.MoveToWeekly);
@@ -87,6 +90,7 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
         UserHelperClass userHelperClass = new UserHelperClass(name,email);
 
         reference.child(uid).setValue(userHelperClass);
+
         reff = FirebaseDatabase.getInstance().getReference("users").child(uid);
 
 
@@ -96,8 +100,7 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
 
                 String name2 = snapshot.child("name").getValue().toString();
                 String email2 = snapshot.child("email").getValue().toString();
-                String text = snapshot.child("hello").getValue().toString();
-                text_lol.setText(text);
+
 
 
 
