@@ -9,21 +9,18 @@ import android.widget.Button;
 
 public class InputWeeklyItems extends AppCompatActivity {
 
-    Button BackFromWeekly;
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_input_weekly_items);
 
 
-        BackFromWeekly = findViewById(R.id.Back_fromDaily);
-        BackFromWeekly.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                Intent intent5 = new Intent(v.getContext(), SignInActivity.class);
-                startActivity(intent5);
-            }
-        });
+        getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+    }
+
+    @Override
+    public boolean onNavigateUp() {
+        finish();
+        return false;
     }
 }

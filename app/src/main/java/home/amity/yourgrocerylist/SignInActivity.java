@@ -94,10 +94,10 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
             @Override
             public void onDataChange(@NonNull DataSnapshot snapshot) {
 
-                String name2 = snapshot.child("name").getValue().toString();
-                String email2 = snapshot.child("email").getValue().toString();
-                String text = snapshot.child("hello").getValue().toString();
-                text_lol.setText(text);
+                //String name2 = snapshot.child("name").getValue().toString();
+                //String email2 = snapshot.child("email").getValue().toString();
+             //   String text = snapshot.child("hello").getValue().toString();
+               // text_lol.setText(text);
 
 
 

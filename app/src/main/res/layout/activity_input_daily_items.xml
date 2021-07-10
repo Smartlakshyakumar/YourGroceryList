@@ -16,13 +16,6 @@
         android:text="INPUT DAILY ITEMS"
         android:textSize="30sp" />
 
-    <Button
-        android:id="@+id/button"
-        android:layout_width="185dp"
-        android:layout_height="88dp"
-        android:text="Button"
-        android:textSize="25sp" />
-
     <EditText
         android:id="@+id/editTextTextPersonName2"
         android:layout_width="188dp"
@@ -33,14 +26,14 @@
 
     <ListView
         android:layout_width="415dp"
-        android:layout_height="390dp" />
+        android:layout_height="wrap_content" >
 
-    <Button
-        android:id="@+id/Back_fromDaily"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_gravity="bottom|end"
-        android:foregroundGravity="top"
-        android:text="Back To Home Screen" />
+        <Button
+            android:id="@+id/button"
+            android:layout_width="185dp"
+            android:layout_height="88dp"
+            android:text="Button"
+            android:textSize="25sp" />
+    </ListView>
 
 </LinearLayout>
