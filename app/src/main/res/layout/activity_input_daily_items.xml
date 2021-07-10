@@ -32,7 +32,15 @@
         android:text="EDIT TEXT" />
 
     <ListView
-        android:layout_width="616dp"
-        android:layout_height="1037dp" />
+        android:layout_width="415dp"
+        android:layout_height="390dp" />
+
+    <Button
+        android:id="@+id/Back_fromDaily"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:foregroundGravity="top"
+        android:text="Back To Home Screen" />
 
 </LinearLayout>
