@@ -99,7 +99,7 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
              //   String text = snapshot.child("hello").getValue().toString();
                // text_lol.setText(text);
 
-
+ //i am done with my code
 
 
 
