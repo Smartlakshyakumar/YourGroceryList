@@ -15,6 +15,12 @@ public class InputWeeklyItems extends AppCompatActivity {
         setContentView(R.layout.activity_input_weekly_items);
 
 
+
+        //kAanhav
+
+
+
+
         getSupportActionBar().setDisplayHomeAsUpEnabled(true);
     }
 
