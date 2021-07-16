@@ -113,14 +113,5 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
         });
     }
 
-
-
-
-
-
-
-
-
-
 }
 
