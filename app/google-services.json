@@ -97,6 +97,14 @@
           }
         },
         {
+          "client_id": "481411586870-h614k9gkq08teb14uquvfm6kt8ghu8mr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "home.amity.yourgrocerylist",
+            "certificate_hash": "177de7b7c5c0954efed8c29d8981b9a3f605c705"
+          }
+        },
+        {
           "client_id": "481411586870-4sst7kbafj96a6cv52bemkf2cf7t9k49.apps.googleusercontent.com",
           "client_type": 3
         }

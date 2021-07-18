@@ -49,7 +49,7 @@ public class SignInActivity extends AppCompatActivity {FirebaseDatabase rootNode
             Move_Daily.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
-                    Intent intent1 = new Intent(v.getContext(), InputDailyItems.class);
+                    Intent intent1 = new Intent(v.getContext());InputDailyItems.class;)
                     startActivity(intent1);
                 }
             });
