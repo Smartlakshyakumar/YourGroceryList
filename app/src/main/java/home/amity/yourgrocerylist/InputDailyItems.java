@@ -2,29 +2,45 @@ package home.amity.yourgrocerylist;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-import android.content.Intent;
-import android.os.Bundle;
-import android.view.View;
-import android.widget.Button;
+ import android.os.Bundle;
+ import android.view.View;
+ import android.widget.ArrayAdapter;
+ import android.widget.Button;
+ import android.widget.EditText;
+ import android.widget.ListView;
 
-public class InputDailyItems extends AppCompatActivity {
+ import java.util.ArrayList;
+ import java.util.List;
 
+ public class MainActivity extends AppCompatActivity {
+    ListView listView;
+    ArrayList<String> list;
+    Button btnAdd;
+    EditText editText;
+    ArrayAdapter<String> arrayAdapter;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_input_daily_items);
+        setContentView(R.layout.activity_main);
+        listView = (ListView) findViewById(R.id.listView);
+        btnAdd = (Button) findViewById(R.id.btnADD);
+        editText = (EditText) findViewById(R.id.etname);
 
-        getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+        list = new ArrayList<String>();
+        arrayAdapter = new ArrayAdapter<String>(getApplicationContext(),
+                android.R.layout.simple_list_item_1, list);
+
+        btnAdd.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String names = editText.getText().toString();
+                list.add(names);
+                listView.setAdapter(arrayAdapter);
+                arrayAdapter.notifyDataSetChanged();
+            }
 
 
-
-
-    }
-
-    @Override
-    public boolean onNavigateUp() {
-        finish();
-        return false;
+        });
     }
 }
