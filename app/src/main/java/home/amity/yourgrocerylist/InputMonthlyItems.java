@@ -12,30 +12,36 @@ import android.widget.ListView;
 import java.util.ArrayList;
 
 public class InputMonthlyItems extends AppCompatActivity {
-    ListView listView;
-    ArrayList<String> list;
-    Button btnAdd;
-    EditText editText;
-    ArrayAdapter<String> arrayAdapter;
+
+    ListView listView1;
+    ArrayList<String> list1;
+    Button btnAdd1;
+    EditText editText1;
+    ArrayAdapter<String> arrayAdapter1;
+    String names1;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main);
-        listView = (ListView) findViewById(R.id.listView);
-        btnAdd = (Button) findViewById(R.id.btnADD);
-        editText = (EditText) findViewById(R.id.etname);
+        setContentView(R.layout.activity_input_monthly_items);
+        listView1 = (ListView) findViewById(R.id.ListView1);
+        btnAdd1 = (Button) findViewById(R.id.ABCD);
+        editText1 = (EditText) findViewById(R.id.EditText1);
 
-        list = new ArrayList<String>();
-        arrayAdapter = new ArrayAdapter<String>(getApplicationContext(),
-                android.R.layout.simple_list_item_1, list);
+        list1 = new ArrayList<String>();
+        arrayAdapter1 = new ArrayAdapter<String>(getApplicationContext(),android.R.layout.simple_list_item_1, list1);
 
-        btnAdd.setOnClickListener(new View.OnClickListener() {
+        btnAdd1.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String names = editText.getText().toString();
-                list.add(names);
-                listView.setAdapter(arrayAdapter);
-                arrayAdapter.notifyDataSetChanged();
+                names1 = editText1.getText().toString();
+                list1.add(names1);
+                listView1.setAdapter(arrayAdapter1);
+                arrayAdapter1.notifyDataSetChanged();
             }
+        });
 
+
+
+    }
+}
