@@ -11,8 +11,8 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.YourGroceryList">
-        <activity android:name=".GetOrderSuggestions"></activity>
-        <activity android:name=".InputMonthlyItems" />
+        <activity android:name=".InputMonthlyItems"></activity>
+        <activity android:name=".GetOrderSuggestions" />
         <activity android:name=".InputWeeklyItems" />
         <activity android:name=".InputDailyItems" />
         <activity android:name=".SignInActivity" />

@@ -1,5 +1,6 @@
 package home.amity.yourgrocerylist;
 
+import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
@@ -21,17 +22,23 @@ public class CustomAdapter extends RecyclerView.Adapter<CustomAdapter.myViewHold
     @NonNull
     @Override
     public myViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        return null;
+        View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.recycler_view_view, parent,false);
+
+        myViewHolder holder = new myViewHolder(view);
+        return holder;
     }
+
 
     @Override
     public void onBindViewHolder(@NonNull myViewHolder holder, int position) {
+        holder.recyclerViewText.setText(list.get(position).toString());
+
 
     }
 
     @Override
     public int getItemCount() {
-        return 0;
+        return list.size();
     }
 
     public class myViewHolder extends RecyclerView.ViewHolder{
