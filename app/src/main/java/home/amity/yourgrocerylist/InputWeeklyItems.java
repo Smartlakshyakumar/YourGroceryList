@@ -12,7 +12,7 @@ import android.widget.ListView;
 
 import java.util.ArrayList;
 
-public class MainActivity extends AppCompatActivity {
+public class InputWeeklyItems extends AppCompatActivity {
     ListView ListView2;
     ArrayList<String> list2;
     Button ABCD2;
