@@ -13,7 +13,7 @@
         android:layout_height="75dp"
         android:gravity="center"
         android:scrollbarSize="25dp"
-        android:text="INPUT MONTHLY ITEMS"
+        android:text="INPUT WEEKLY ITEMS"
         android:textSize="30sp" />
 
     <EditText
