@@ -37,7 +37,7 @@ public class CustomAdapter extends RecyclerView.Adapter<CustomAdapter.myViewHold
         holder.recyclerViewButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Snackbar.make(v, list.get(position).toString(), Snackbar.LENGTH_LONG);
+                Snackbar.make(v, list.get(position).toString(), Snackbar.LENGTH_LONG).show();
             }
         });
 
