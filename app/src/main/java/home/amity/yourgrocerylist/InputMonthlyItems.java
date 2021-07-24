@@ -25,7 +25,7 @@ public class InputMonthlyItems extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_input_monthly_items);
         listView1 = (ListView) findViewById(R.id.ListView1);
-        btnAdd1 = (Button) findViewById(R.id.ABCD);
+        btnAdd1 = (Button) findViewById(R.id.ABCD2);
         editText1 = (EditText) findViewById(R.id.EditText1);
 
         list1 = new ArrayList<String>();
