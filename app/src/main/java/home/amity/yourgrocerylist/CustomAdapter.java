@@ -9,6 +9,8 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.google.android.material.snackbar.Snackbar;
+
 import java.util.ArrayList;
 
 public class CustomAdapter extends RecyclerView.Adapter<CustomAdapter.myViewHolder> {
@@ -32,7 +34,12 @@ public class CustomAdapter extends RecyclerView.Adapter<CustomAdapter.myViewHold
     @Override
     public void onBindViewHolder(@NonNull myViewHolder holder, int position) {
         holder.recyclerViewText.setText(list.get(position).toString());
-
+        holder.recyclerViewButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Snackbar.make(v, list.get(position).toString(), Snackbar.LENGTH_LONG);
+            }
+        });
 
     }
 
