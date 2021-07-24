@@ -12,8 +12,6 @@ public class GetOrderSuggestions extends AppCompatActivity {
 
     ArrayList list;
 
-
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -30,9 +28,12 @@ public class GetOrderSuggestions extends AppCompatActivity {
     }
 
     void generateData() {
+
+        for ( int count = 0; count <= 100; count++){
+            list.add("Value" + (count+1));}
+
         // this brings data from firebase according to time frequency
         //  https://developer.android.com/reference/java/util/Date
         //  https://developer.android.com/reference/java/sql/Time
     }
-
 }
