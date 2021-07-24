@@ -13,31 +13,31 @@ import android.widget.ListView;
 import java.util.ArrayList;
 
 public class MainActivity extends AppCompatActivity {
-    ListView ListView;
-    ArrayList<String> list;
-    Button ABCD;
+    ListView ListView2;
+    ArrayList<String> list2;
+    Button ABCD2;
     EditText editTextTextPersonName2;
-    ArrayAdapter<String> arrayAdapter;
+    ArrayAdapter<String> arrayAdapter2;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
-        ListView = (ListView) findViewById(R.id.ListView);
-        ABCD= (Button) findViewById(R.id.ABCD);
-        editTextTextPersonName2 = (EditText) findViewById(R.id.editTextTextPersonName2);
+        ListView2 = (ListView)findViewById(R.id.ListView);
+        ABCD2= (Button) findViewById(R.id.ABCD);
+        editTextTextPersonName2 = (EditText)findViewById(R.id.editTextTextPersonName2);
 
-        list = new ArrayList<String>();
-        arrayAdapter = new ArrayAdapter<String>(getApplicationContext(),
-                android.R.layout.simple_list_item_1, list);
+        list2 = new ArrayList<String>();
+        arrayAdapter2 = new ArrayAdapter<String>(getApplicationContext(),
+                android.R.layout.simple_list_item_1, list2);
 
-        ABCD.setOnClickListener(new View.OnClickListener() {
+        ABCD2.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 String names = editTextTextPersonName2.getText().toString();
-                list.add(names);
-                ListView.setAdapter(arrayAdapter);
-                arrayAdapter.notifyDataSetChanged();
+                list2.add(names);
+                ListView.setAdapter(arrayAdapter2);
+                arrayAdapter2.notifyDataSetChanged();
             }
 
 
