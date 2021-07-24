@@ -22,7 +22,7 @@ public class InputWeeklyItems extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main);
+        setContentView(R.layout.activity_input_weekly_items);
         ListView2 = (ListView)findViewById(R.id.ListView);
         ABCD2= (Button) findViewById(R.id.ABCD);
         editTextTextPersonName2 = (EditText)findViewById(R.id.editTextTextPersonName2);
