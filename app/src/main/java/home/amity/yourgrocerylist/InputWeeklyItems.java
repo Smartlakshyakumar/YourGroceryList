@@ -36,7 +36,7 @@ public class MainActivity extends AppCompatActivity {
             public void onClick(View v) {
                 String names = editTextTextPersonName2.getText().toString();
                 list2.add(names);
-                ListView.setAdapter(arrayAdapter2);
+                ListView2.setAdapter(arrayAdapter2);
                 arrayAdapter2.notifyDataSetChanged();
             }
 
